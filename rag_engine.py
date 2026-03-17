@@ -3,7 +3,6 @@ from langchain_community.vectorstores import FAISS
 from langchain.text_splitter import RecursiveCharacterTextSplitter
 import os
 
-# Set your API Key
 os.environ["OPENAI_API_KEY"] = "your_openai_api_key_here"
 
 embeddings = OpenAIEmbeddings()
